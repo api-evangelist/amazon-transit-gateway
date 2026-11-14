@@ -2,6 +2,7 @@
 generated: '2026-09-20'
 method: searched
 source: https://aws.amazon.com/transit-gateway/pricing/
+name: Amazon Transit Gateway API Plans
 sources:
 - https://aws.amazon.com/transit-gateway/pricing/
 provenance:
@@ -34,7 +35,7 @@ plans:
   period: per-use
   unit: per GB processed
 x-canonical:
-  generated: '2026-11-06'
+  generated: '2026-11-13'
   vocabulary: engine/economics/plans-canonical.yml
   models:
   - hybrid

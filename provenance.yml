@@ -5,12 +5,24 @@ artifacts:
   agentic-access/amazon-transit-gateway-agentic-access.yml:
     method: generated
     evidence: declared in the artifact
+  ai-preferences/amazon-transit-gateway-ai-preferences.yml:
+    method: harvested
+    evidence: declared in the artifact
   authentication/amazon-transit-gateway-authentication.yml:
     method: derived
     evidence: declared in the artifact
   capabilities/amazon-transit-gateway-capability-edges.yml:
     method: unknown
     evidence: no authorship recorded
+  certification/observations-2026-11-11.jsonl:
+    method: unknown
+    evidence: no authorship recorded
+  certification/status.yml:
+    method: unknown
+    evidence: no authorship recorded
+  cli/amazon-transit-gateway-cli.yml:
+    method: searched
+    evidence: declared in the artifact
   collections/amazon-transit-gateway-route-tables-api.opencollection.json:
     method: derived
     evidence: openapi/amazon-transit-gateway-route-tables-api
@@ -35,6 +47,18 @@ artifacts:
   collections/amazon-transit-gateway.postman_collection.json:
     method: derived
     evidence: openapi/amazon-transit-gateway
+  compliance/amazon-transit-gateway-compliance.yml:
+    method: harvested
+    evidence: declared in the artifact
+  conformance/amazon-transit-gateway-conformance.yml:
+    method: derived
+    evidence: declared in the artifact
+  data-model/amazon-transit-gateway-data-model.yml:
+    method: derived
+    evidence: declared in the artifact
+  eligibility/amazon-transit-gateway-eligibility.yml:
+    method: harvested
+    evidence: declared in the artifact
   examples/amazon-transit-gateway-example.json:
     method: unknown
     evidence: no authorship recorded
@@ -44,6 +68,9 @@ artifacts:
   front-door-ai/2026-09-17.yml:
     method: unknown
     evidence: no authorship recorded
+  hosts/amazon-transit-gateway-hosts.yml:
+    method: derived
+    evidence: declared in the artifact
   integrations/_index.yml:
     method: generated
     evidence: carries an API Evangelist house phrase
@@ -74,7 +101,7 @@ artifacts:
   kin/checks-2026-10-23T222754.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
-  kin/checks-2026-11-02T082323.yml:
+  kin/checks-2026-11-06T143934.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-09-23T000603.yml:
@@ -143,6 +170,18 @@ artifacts:
   kin/score-2026-11-02T082323.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-11-06T143934.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
+  llms/amazon-transit-gateway-llms-provenance.yml:
+    method: unknown
+    evidence: no authorship recorded
+  llms/amazon-transit-gateway-llms.txt:
+    method: unknown
+    evidence: no authorship recorded
+  mcp/amazon-transit-gateway-mcp.yml:
+    method: derived
+    evidence: declared in the artifact
   openapi/_original/amazon-transit-gateway-openapi.yml:
     method: harvested
     evidence: found in openapi/_original/; the fetch URL and bytes were not recorded, so byte-identity
@@ -156,6 +195,12 @@ artifacts:
   openapi/amazon-transit-gateway-vpc-attachments-api-openapi.yml:
     method: derived
     evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  packages/amazon-transit-gateway-packages.yml:
+    method: unknown
+    evidence: no authorship recorded
+  patterns/amazon-transit-gateway-patterns.yml:
+    method: derived
+    evidence: declared in the artifact
   plans/amazon-transit-gateway-plans-pricing.yml:
     method: searched
     evidence: declared in the artifact
@@ -168,10 +213,16 @@ artifacts:
   postman/amazon-transit-gateway-vpc-attachments-api.postman_collection.json:
     method: derived
     evidence: openapi/amazon-transit-gateway-vpc-attachments-api
+  privacy/amazon-transit-gateway-privacy-policy.yml:
+    method: harvested
+    evidence: declared in the artifact
   rate-limits/amazon-transit-gateway-rate-limits.yml:
     method: generated
     evidence: declared in the artifact
   rules/amazon-transit-gateway-jsonschema-spectral-rules.yml:
+    method: generated
+    evidence: declared in the artifact
+  rules/amazon-transit-gateway-rules.yml:
     method: generated
     evidence: declared in the artifact
   rules/amazon-transit-gateway-spectral-rules.yml:
@@ -189,6 +240,27 @@ artifacts:
   sla/amazon-transit-gateway-sla.yml:
     method: generated
     evidence: declared in the artifact
+  terms/amazon-transit-gateway-terms-of-service.yml:
+    method: harvested
+    evidence: declared in the artifact
+  vendors/amazon-transit-gateway-vendors.yml:
+    method: unknown
+    evidence: no authorship recorded
   vocabulary/amazon-transit-gateway-vocabulary.yaml:
+    method: unknown
+    evidence: no authorship recorded
+  vocabulary/amazon-transit-gateway-vocabulary.yml:
+    method: derived
+    evidence: declared in the artifact
+  well-known/amazon-transit-gateway-midway-auth-openid-configuration.json:
+    method: unknown
+    evidence: no authorship recorded
+  well-known/amazon-transit-gateway-repost-security.txt:
+    method: unknown
+    evidence: no authorship recorded
+  well-known/amazon-transit-gateway-security.txt:
+    method: unknown
+    evidence: no authorship recorded
+  well-known/amazon-transit-gateway-well-known.yml:
     method: unknown
     evidence: no authorship recorded

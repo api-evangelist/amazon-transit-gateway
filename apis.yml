@@ -1,7 +1,9 @@
 name: Amazon Transit Gateway
+
 description: >-
   Amazon Transit Gateway connects VPCs and on-premises networks through a central hub, simplifying network architecture
   and reducing operational complexity for large-scale cloud deployments.
+
 deliveryModel:
   model: saas
   open_source: false
@@ -14,7 +16,9 @@ deliveryModel:
   - pricing
   generated: '2026-08-28'
   method: derived
+
 specificationVersion: '0.23'
+
 accessModel:
   pricing: paid
   onboarding: unknown
@@ -27,12 +31,155 @@ accessModel:
   - plans
   - authentication
   - security
-  generated: '2026-11-06'
+  generated: '2026-11-13'
   method: derived
 image: https://a0.awsstatic.com/libra-css/images/logos/aws_logo_smile_1200x630.png
+
 url: https://aws.amazon.com/transit-gateway/
+
 created: '2024-01-15'
+
 modified: '2026-05-19'
+
+maintainers:
+  - FN: Kin Lane
+    email: kin@apievangelist.com
+    url: https://apievangelist.com
+
+tags:
+  - Amazon Web Services
+  - Cloud Networking
+  - Network Hub
+  - Networking
+  - Transit Gateway
+  - VPC
+tags_raw:
+  - AWS
+  - Cloud Networking
+  - Network Hub
+  - Networking
+  - Transit Gateway
+  - VPC
+
+common:
+  - type: Spectral
+    url: rules/amazon-transit-gateway-spectral-rules.yml
+  - type: Spectral
+    url: rules/amazon-transit-gateway-rules.yml
+  - type: Spectral
+    url: rules/amazon-transit-gateway-jsonschema-spectral-rules.yml
+  - type: Vocabulary
+    url: vocabulary/amazon-transit-gateway-vocabulary.yml
+  - type: DataModel
+    url: data-model/amazon-transit-gateway-data-model.yml
+  - type: CLI
+    url: cli/amazon-transit-gateway-cli.yml
+  - type: Compliance
+    url: https://aws.amazon.com/compliance/
+  - type: Conformance
+    url: conformance/amazon-transit-gateway-conformance.yml
+  - type: LLMsTxt
+    url: llms/amazon-transit-gateway-llms.txt
+  - type: SecurityTxt
+    url: well-known/amazon-transit-gateway-security.txt
+  - type: SecurityTxt
+    url: well-known/amazon-transit-gateway-repost-security.txt
+  - type: WellKnown
+    url: well-known/amazon-transit-gateway-well-known.yml
+  - type: Hosts
+    url: hosts/amazon-transit-gateway-hosts.yml
+  - type: Vendors
+    url: vendors/amazon-transit-gateway-vendors.yml
+  - type: Security
+    url: https://aws.amazon.com/security/?nc2=h_dsc_aa_sec
+  - type: Newsroom
+    url: https://aws.amazon.com/media/?nc2=h_sol_ind_med
+  - type: GettingStarted
+    url: https://docs.aws.amazon.com/vpc/latest/tgw/tgw-getting-started.html
+  - type: RateLimits
+    url: rate-limits/amazon-transit-gateway-rate-limits.yml
+  - type: FinOps
+    url: finops/amazon-transit-gateway-finops.yml
+  - type: Pricing
+    url: https://aws.amazon.com/transit-gateway/pricing/
+  - type: Plans
+    url: plans/amazon-transit-gateway-plans-pricing.yml
+  - type: CapabilityMap
+    url: capabilities/amazon-transit-gateway-capability-edges.yml
+    name: Amazon Transit Gateway Business Capability Map
+  - type: PostmanWorkspace
+    url: https://www.postman.com/kinlaneapi/amazon-transit-gateway/overview
+  - type: AgenticAccess
+    url: agentic-access/amazon-transit-gateway-agentic-access.yml
+  - type: TrustCenter
+    url: security/amazon-transit-gateway-trust-center.yml
+  - type: VulnerabilityDisclosure
+    url: security/amazon-transit-gateway-vulnerability-disclosure.yml
+  - type: DomainSecurity
+    url: security/amazon-transit-gateway-domain-security.yml
+  - type: Authentication
+    url: authentication/amazon-transit-gateway-authentication.yml
+  - type: Portal
+    url: https://aws.amazon.com/
+  - type: Website
+    url: https://aws.amazon.com/transit-gateway/
+  - type: Documentation
+    url: https://docs.aws.amazon.com/vpc/latest/tgw/
+  - type: TermsOfService
+    url: https://aws.amazon.com/service-terms/
+  - type: PrivacyPolicy
+    url: https://aws.amazon.com/privacy/
+  - type: Support
+    url: https://aws.amazon.com/premiumsupport/
+  - type: Blog
+    url: https://aws.amazon.com/blogs/networking-and-content-delivery/
+  - type: GitHubOrganization
+    url: https://github.com/aws
+  - type: Console
+    url: https://console.aws.amazon.com/vpc/
+  - type: Signup
+    url: https://signin.aws.amazon.com/signup?request_type=register
+  - type: Login
+    url: https://aws.amazon.com/console/
+  - type: StatusPage
+    url: https://health.aws.amazon.com/health/status
+  - type: Knowledge Center
+    url: https://repost.aws/knowledge-center
+  - type: YouTube
+    url: https://www.youtube.com/user/AmazonWebServices
+  - type: StackOverflow
+    url: https://stackoverflow.com/questions/tagged/aws-transit-gateway
+  - type: Contact
+    url: https://aws.amazon.com/contact-us/
+  - type: SpectralRules
+    url: >-
+      https://raw.githubusercontent.com/api-evangelist/amazon-transit-gateway/refs/heads/main/rules/amazon-transit-gateway-spectral-rules.yml
+  - type: Vocabulary
+    url: >-
+      https://raw.githubusercontent.com/api-evangelist/amazon-transit-gateway/refs/heads/main/vocabulary/amazon-transit-gateway-vocabulary.yaml
+  - type: Features
+    data:
+      - name: Automation
+        description: Automate operational tasks with Amazon Transit Gateway.
+      - name: API Access
+        description: Programmatic access to Amazon Transit Gateway resources.
+  - type: UseCases
+    data:
+      - name: Cloud Operations
+        description: Use Amazon Transit Gateway to manage and automate cloud operations.
+  - type: Integrations
+    url: https://aws.amazon.com/partners/
+  - type: UsageTerms
+    url: terms/amazon-transit-gateway-terms-of-service.yml
+  - type: DataProcessing
+    url: privacy/amazon-transit-gateway-privacy-policy.yml
+  - type: Attestations
+    url: compliance/amazon-transit-gateway-compliance.yml
+  - type: Eligibility
+    url: eligibility/amazon-transit-gateway-eligibility.yml
+  - type: AIPreferences
+    url: ai-preferences/amazon-transit-gateway-ai-preferences.yml
+
 apis:
 - aid: amazon-transit-gateway:amazon-transit-gateway-route-tables-api
   name: Amazon Transit Gateway Route Tables API
@@ -150,80 +297,7 @@ apis:
     url: https://docs.aws.amazon.com/vpc/latest/tgw/TGW_Scenarios.html
   - type: Security
     url: https://docs.aws.amazon.com/vpc/latest/tgw/tgw-security.html
-common:
-  - type: RateLimits
-    url: rate-limits/amazon-transit-gateway-rate-limits.yml
-  - type: FinOps
-    url: finops/amazon-transit-gateway-finops.yml
-  - type: Pricing
-    url: https://aws.amazon.com/transit-gateway/pricing/
-  - type: Plans
-    url: plans/amazon-transit-gateway-plans-pricing.yml
-  - type: CapabilityMap
-    url: capabilities/amazon-transit-gateway-capability-edges.yml
-    name: Amazon Transit Gateway Business Capability Map
-  - type: PostmanWorkspace
-    url: https://www.postman.com/kinlaneapi/amazon-transit-gateway/overview
-  - type: AgenticAccess
-    url: agentic-access/amazon-transit-gateway-agentic-access.yml
-  - type: TrustCenter
-    url: security/amazon-transit-gateway-trust-center.yml
-  - type: VulnerabilityDisclosure
-    url: security/amazon-transit-gateway-vulnerability-disclosure.yml
-  - type: DomainSecurity
-    url: security/amazon-transit-gateway-domain-security.yml
-  - type: Authentication
-    url: authentication/amazon-transit-gateway-authentication.yml
-  - type: Portal
-    url: https://aws.amazon.com/
-  - type: Website
-    url: https://aws.amazon.com/transit-gateway/
-  - type: Documentation
-    url: https://docs.aws.amazon.com/vpc/latest/tgw/
-  - type: TermsOfService
-    url: https://aws.amazon.com/service-terms/
-  - type: PrivacyPolicy
-    url: https://aws.amazon.com/privacy/
-  - type: Support
-    url: https://aws.amazon.com/premiumsupport/
-  - type: Blog
-    url: https://aws.amazon.com/blogs/networking-and-content-delivery/
-  - type: GitHubOrganization
-    url: https://github.com/aws
-  - type: Console
-    url: https://console.aws.amazon.com/vpc/
-  - type: Signup
-    url: https://signin.aws.amazon.com/signup?request_type=register
-  - type: Login
-    url: https://aws.amazon.com/console/
-  - type: StatusPage
-    url: https://health.aws.amazon.com/health/status
-  - type: Knowledge Center
-    url: https://repost.aws/knowledge-center
-  - type: YouTube
-    url: https://www.youtube.com/user/AmazonWebServices
-  - type: StackOverflow
-    url: https://stackoverflow.com/questions/tagged/aws-transit-gateway
-  - type: Contact
-    url: https://aws.amazon.com/contact-us/
-  - type: SpectralRules
-    url: >-
-      https://raw.githubusercontent.com/api-evangelist/amazon-transit-gateway/refs/heads/main/rules/amazon-transit-gateway-spectral-rules.yml
-  - type: Vocabulary
-    url: >-
-      https://raw.githubusercontent.com/api-evangelist/amazon-transit-gateway/refs/heads/main/vocabulary/amazon-transit-gateway-vocabulary.yaml
-  - type: Features
-    data:
-      - name: Automation
-        description: Automate operational tasks with Amazon Transit Gateway.
-      - name: API Access
-        description: Programmatic access to Amazon Transit Gateway resources.
-  - type: UseCases
-    data:
-      - name: Cloud Operations
-        description: Use Amazon Transit Gateway to manage and automate cloud operations.
-  - type: Integrations
-    url: https://aws.amazon.com/partners/
+
 integrations:
   - name: Partner Programs
   - name: Resources
@@ -233,23 +307,12 @@ integrations:
   - name: AWS Partner Central
   - name: Partner Paths
   - name: co-sell with AWS
-maintainers:
-  - FN: Kin Lane
-    email: kin@apievangelist.com
-    url: https://apievangelist.com
-tags:
-  - Amazon Web Services
-  - Cloud Networking
-  - Network Hub
-  - Networking
-  - Transit Gateway
-  - VPC
-tags_raw:
-  - AWS
-  - Cloud Networking
-  - Network Hub
-  - Networking
-  - Transit Gateway
-  - VPC
+
 x-parent: amazon-web-services
+
 x-relationship: product
+x-enrichment:
+  date: '2026-11-11'
+  status: enriched
+  artifacts_added: 2
+  pass: local-v6
